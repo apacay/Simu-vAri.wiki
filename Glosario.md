@@ -1,6 +1,6 @@
 # Glosario
 
-Acrónimos usados en la documentación. Ver [[Arquitectura#Clasificación-de-variables|Arquitectura]], [[Modelo-de-Técnicos#Conceptos-TPLLTPS|Modelo de Técnicos]], [[Métricas#Métricas-principales|Métricas]].
+Acrónimos usados en la documentación. Ver [Arquitectura](https://github.com/apacay/Simu-vAri/wiki/Arquitectura#Clasificación-de-variables), [Modelo de Técnicos](https://github.com/apacay/Simu-vAri/wiki/Modelo-de-Técnicos#Conceptos-TPLLTPS), [Métricas](https://github.com/apacay/Simu-vAri/wiki/Métricas#Métricas-principales).
 
 | Acrónimo | Significado | Descripción |
 |----------|-------------|-------------|

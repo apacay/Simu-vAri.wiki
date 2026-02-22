@@ -1,6 +1,6 @@
 # Métricas
 
-Métricas de la simulación. Ver [[Arquitectura#Clasificación-de-variables|Arquitectura]] para variables de estado y [[API#Atributos-del-estado|API]] para acceso programático.
+Métricas de la simulación. Ver [Arquitectura](https://github.com/apacay/Simu-vAri/wiki/Arquitectura#Clasificación-de-variables) para variables de estado y [API](https://github.com/apacay/Simu-vAri/wiki/API#Atributos-del-estado) para acceso programático.
 
 ## Métricas principales
 
@@ -36,7 +36,7 @@ Ventana de 120 días con mayor beneficio acumulado.
 | BENEFICIO_NETO_PREPAGO | Ingresos de bloque prepago |
 | BENEFICIO_NETO_SUSCRIPCION | Ingresos de suscripciones |
 | COSTOS_DESARROLLO | Costo fijo mensual acumulado |
-| COSTO_MKT | [[Glosario|MKT]] acumulado |
+| COSTO_MKT | [MKT](https://github.com/apacay/Simu-vAri/wiki/Glosario)] acumulado |
 | COSTOS_TECNICOS | Pago a técnicos |
 | COSTOS_RESARCIMIENTO | Compensaciones |
 
@@ -48,10 +48,10 @@ Ventana de 120 días con mayor beneficio acumulado.
 |---------|-------------|
 | Suscripciones_Totales | Clientes con suscripción activa |
 | Prepagos_Totales | Clientes con prepago activo |
-| PE_Trabajo_Aislado | Clientes esporádicos ([[Glosario|TA]]) |
-| PE_con_paquetes | [[Glosario|PE]] con suscripción o prepago |
+| PE_Trabajo_Aislado | Clientes esporádicos ([TA](https://github.com/apacay/Simu-vAri/wiki/Glosario)]) |
+| PE_con_paquetes | [PE](https://github.com/apacay/Simu-vAri/wiki/Glosario)] con suscripción o prepago |
 | Asiduos_* | Clientes recurrentes |
-| CE_* | Clientes [[Glosario|CE]] no asiduos |
+| CE_* | Clientes [CE](https://github.com/apacay/Simu-vAri/wiki/Glosario)] no asiduos |
 | Disconformes_* | Clientes insatisfechos por segmento |
 
 ---
@@ -75,7 +75,7 @@ Capturadas semanalmente:
 | suscripcion_no_renovacion | Bajas por no renovación |
 | prepago_no_renovacion | Prepagos no renovados |
 | prepago_abandono_insatisfecho | Abandonos por insatisfacción |
-| trabajo_aislado_insatisfecho | [[Glosario|TA]] insatisfechos |
+| trabajo_aislado_insatisfecho | [TA](https://github.com/apacay/Simu-vAri/wiki/Glosario)] insatisfechos |
 | calendarizacion_sin_tecnico | Perdidos por falta de técnico |
 
 ---
@@ -84,8 +84,8 @@ Capturadas semanalmente:
 
 | Métrica | Descripción |
 |---------|-------------|
-| Tecnicos_Dev | [[Glosario|Dev]]s activos |
-| Tecnicos_AppsIT | Técnicos [[Glosario|Apps/IT]] activos |
+| Tecnicos_Dev | [Dev](https://github.com/apacay/Simu-vAri/wiki/Glosario)]s activos |
+| Tecnicos_AppsIT | Técnicos [Apps/IT](https://github.com/apacay/Simu-vAri/wiki/Glosario)] activos |
 | contrataciones_pendientes | Técnicos por incorporar |
 | trabajos_perdidos_por_tipo | Perdidos por APPS/IT/DESARROLLO |
 

@@ -7,9 +7,9 @@ Simulación por eventos discretos (día a día) de una plataforma que conecta t�
 ## Características principales
 
 - **Tres modalidades de pago**: Suscripción, Prepago y Trabajo Aislado
-- **Tipos de clientes**: Nuevos (adquiridos vía [[Glosario|MKT]]) y Preexistentes ([[Glosario|PE]])
-- **Tipos de trabajos**: Apps (52%), [[Glosario|IT]] (43%), Desarrollo (5%)
-- **Modelo de técnicos**: [[Glosario|Dev]]s y [[Glosario|Apps/IT]] con disponibilidad [[Glosario|TPLL]]/[[Glosario|TPS]]
+- **Tipos de clientes**: Nuevos (adquiridos vía [MKT](https://github.com/apacay/Simu-vAri/wiki/Glosario)) y Preexistentes ([PE](https://github.com/apacay/Simu-vAri/wiki/Glosario))
+- **Tipos de trabajos**: Apps (52%), [IT](https://github.com/apacay/Simu-vAri/wiki/Glosario) (43%), Desarrollo (5%)
+- **Modelo de técnicos**: [Dev](https://github.com/apacay/Simu-vAri/wiki/Glosario)s y [Apps/IT](https://github.com/apacay/Simu-vAri/wiki/Glosario) con disponibilidad [TPLL](https://github.com/apacay/Simu-vAri/wiki/Glosario)/[TPS](https://github.com/apacay/Simu-vAri/wiki/Glosario)
 - **Métricas financieras**: Beneficio neto, día de equilibrio, mejor trimestre
 - **Sistema de satisfacción**: Modelo probabilístico con múltiples factores
 
@@ -25,15 +25,15 @@ python run_benchmark.py --runs 20 --graficos
 
 ## Páginas de la wiki
 
-- [[Instalación]] - Requisitos y configuración
-- [[Uso]] - Comandos y parámetros
-- [[Arquitectura]] - Estructura del modelo
-- [[Configuración]] - Parámetros ajustables
-- [[Métricas]] - Variables de resultado
-- [[Modelo-de-Técnicos]] - [[Glosario|TPLL]], [[Glosario|TPS]] y capacidad
-- [[API]] - Uso desde código Python
-- [[Modelo-Conceptual]] - FDP y flujo conceptual
-- [[Glosario]] - Acrónimos
+- [Instalación](https://github.com/apacay/Simu-vAri/wiki/Instalación) - Requisitos y configuración
+- [Uso](https://github.com/apacay/Simu-vAri/wiki/Uso) - Comandos y parámetros
+- [Arquitectura](https://github.com/apacay/Simu-vAri/wiki/Arquitectura) - Estructura del modelo
+- [Configuración](https://github.com/apacay/Simu-vAri/wiki/Configuración) - Parámetros ajustables
+- [Métricas](https://github.com/apacay/Simu-vAri/wiki/Métricas) - Variables de resultado
+- [Modelo-de-Técnicos](https://github.com/apacay/Simu-vAri/wiki/Modelo-de-Técnicos) - [TPLL](https://github.com/apacay/Simu-vAri/wiki/Glosario), [TPS](https://github.com/apacay/Simu-vAri/wiki/Glosario) y capacidad
+- [API](https://github.com/apacay/Simu-vAri/wiki/API) - Uso desde código Python
+- [Modelo-Conceptual](https://github.com/apacay/Simu-vAri/wiki/Modelo-Conceptual) - FDP y flujo conceptual
+- [Glosario](https://github.com/apacay/Simu-vAri/wiki/Glosario) - Acrónimos
 
 ## Estructura del proyecto
 

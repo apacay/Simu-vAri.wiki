@@ -1,6 +1,6 @@
 # API
 
-Uso programático de la simulación. Ver [[Uso#Simulación-individual|Uso]] para la línea de comandos y [[Métricas#Métricas-principales|Métricas]] para las variables de resultado.
+Uso programático de la simulación. Ver [Uso](https://github.com/apacay/Simu-vAri/wiki/Uso#Simulación-individual) para la línea de comandos y [Métricas](https://github.com/apacay/Simu-vAri/wiki/Métricas#Métricas-principales) para las variables de resultado.
 
 ## Simulación individual
 
@@ -34,14 +34,14 @@ estado.COSTOS_DESARROLLO
 estado.COSTO_MKT
 estado.COSTOS_TECNICOS
 
-# Clientes ([[Glosario|PE]], [[Glosario|CE]], [[Glosario|TA]])
+# Clientes ([PE](https://github.com/apacay/Simu-vAri/wiki/Glosario)], [CE](https://github.com/apacay/Simu-vAri/wiki/Glosario)], [TA](https://github.com/apacay/Simu-vAri/wiki/Glosario)])
 estado.Suscripciones_Totales
 estado.Prepagos_Totales
 estado.PE_Trabajo_Aislado
 estado.Asiduos_Suscripcion
 estado.Asiduos_Prepago
 
-# Técnicos ([[Glosario|Dev]], [[Glosario|Apps/IT]])
+# Técnicos ([Dev](https://github.com/apacay/Simu-vAri/wiki/Glosario)], [Apps/IT](https://github.com/apacay/Simu-vAri/wiki/Glosario)])
 estado.Tecnicos_Dev
 estado.Tecnicos_AppsIT
 

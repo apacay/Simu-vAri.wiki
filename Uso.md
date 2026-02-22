@@ -1,6 +1,6 @@
 # Uso
 
-Comandos y parámetros. Ver [[API#Simulación-individual|API]] para uso desde código y [[Instalación#Requisitos|Instalación]] para requisitos.
+Comandos y parámetros. Ver [API](https://github.com/apacay/Simu-vAri/wiki/API#Simulación-individual) para uso desde código y [Instalación](https://github.com/apacay/Simu-vAri/wiki/Instalación#Requisitos) para requisitos.
 
 ## Simulación individual
 
@@ -16,7 +16,7 @@ python run_simulacion.py --dias 365 --implementaciones 30 --marketing 2000
 |-----------|-------|-------------|---------|
 | `--dias` | `-T` | Días a simular | 365 |
 | `--implementaciones` | `-N` | Frecuencia de implementaciones (días) | 30 |
-| `--marketing` | `-M` | Presupuesto mensual [[Glosario|MKT]] (500-4500) | 2000 |
+| `--marketing` | `-M` | Presupuesto mensual [MKT](https://github.com/apacay/Simu-vAri/wiki/Glosario)] (500-4500) | 2000 |
 | `--silencioso` | `-q` | No imprimir resultados | - |
 | `--graficos` | `-g` | Generar gráficos PNG | - |
 
@@ -50,7 +50,7 @@ python run_benchmark.py --runs 20 --graficos
 | `--runs` | `-r` | Número de corridas | 10 |
 | `--dias` | `-T` | Días por corrida | 3653 |
 | `--implementaciones` | `-N` | Frecuencia implementaciones | 30 |
-| `--marketing` | `-M` | Presupuesto [[Glosario|MKT]] | 2000 |
+| `--marketing` | `-M` | Presupuesto [MKT](https://github.com/apacay/Simu-vAri/wiki/Glosario)] | 2000 |
 | `--seed` | `-s` | Semilla para reproducibilidad | - |
 | `--graficos` | `-g` | Generar gráficos | - |
 | `--output-graficos` | - | Directorio de gráficos | graficos_benchmark |

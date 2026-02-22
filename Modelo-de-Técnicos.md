@@ -1,26 +1,26 @@
 # Modelo de Técnicos
 
-Modelo de disponibilidad de técnicos. Ver [[Arquitectura#Flujo-diario|Arquitectura]] para el flujo general y [[Configuración#Técnicos|Configuración]] para parámetros (minutos/día, rotación).
+Modelo de disponibilidad de técnicos. Ver [Arquitectura](https://github.com/apacay/Simu-vAri/wiki/Arquitectura#Flujo-diario) para el flujo general y [Configuración](https://github.com/apacay/Simu-vAri/wiki/Configuración#Técnicos) para parámetros (minutos/día, rotación).
 
 ## Conceptos TPLL/TPS
 
 | Concepto | Significado |
 |----------|-------------|
-| **[[Glosario|TPLL]]** | Tiempo Próxima Llegada de clientes |
-| **[[Glosario|TPS]]** | Vector de Tiempos Próxima Salida (cuando se libera cada técnico). |
-| **[[Glosario|HIGH_VALUE]]** | `inf` - indica técnico libre |
+| **[TPLL](https://github.com/apacay/Simu-vAri/wiki/Glosario)]** | Tiempo Próxima Llegada de clientes |
+| **[TPS](https://github.com/apacay/Simu-vAri/wiki/Glosario)]** | Vector de Tiempos Próxima Salida (cuando se libera cada técnico). |
+| **[HIGH_VALUE](https://github.com/apacay/Simu-vAri/wiki/Glosario)]** | `inf` - indica técnico libre |
 
 ## Tipos de técnicos
 
 | Tipo | Capacidad/día | Trabajos que atiende |
 |------|---------------|----------------------|
-| **[[Glosario|Dev]]** | 6 h (360 min) | DESARROLLO, APPS, [[Glosario|IT]] |
-| **[[Glosario|Apps/IT]]** | 8 h (480 min) | APPS, IT únicamente |
+| **[Dev](https://github.com/apacay/Simu-vAri/wiki/Glosario)]** | 6 h (360 min) | DESARROLLO, APPS, [IT](https://github.com/apacay/Simu-vAri/wiki/Glosario)] |
+| **[Apps/IT](https://github.com/apacay/Simu-vAri/wiki/Glosario)]** | 8 h (480 min) | APPS, IT únicamente |
 
 ### Prioridad de asignación
 
-1. Trabajo DESARROLLO → [[Glosario|Dev]] únicamente
-2. Trabajo APPS o [[Glosario|IT]] → [[Glosario|Apps/IT]] preferente, Dev si está libre
+1. Trabajo DESARROLLO → [Dev](https://github.com/apacay/Simu-vAri/wiki/Glosario)] únicamente
+2. Trabajo APPS o [IT](https://github.com/apacay/Simu-vAri/wiki/Glosario)] → [Apps/IT](https://github.com/apacay/Simu-vAri/wiki/Glosario)] preferente, Dev si está libre
 
 ## Flujo al llegar un cliente
 
