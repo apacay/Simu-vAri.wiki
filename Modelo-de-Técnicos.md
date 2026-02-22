@@ -2,7 +2,7 @@
 
 Modelo de disponibilidad de técnicos. Ver [[Arquitectura#Flujo-diario|Arquitectura]] para el flujo general y [[Configuración#Técnicos|Configuración]] para parámetros (minutos/día, rotación).
 
-## Conceptos [[Glosario|TPLL]]/[[Glosario|TPS]]
+## Conceptos TPLL/TPS
 
 | Concepto | Significado |
 |----------|-------------|
