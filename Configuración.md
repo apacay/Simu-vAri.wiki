@@ -1,6 +1,6 @@
 # Configuración
 
-Todos los parámetros se encuentran en `simulacion/config.py`. Ver [[Arquitectura#Clasificación de variables|Arquitectura]] para el contexto del modelo.
+Todos los parámetros se encuentran en `simulacion/config.py`. Ver [[Arquitectura#Clasificación-de-variables|Arquitectura]] para el contexto del modelo.
 
 ## Parámetros de tiempo
 

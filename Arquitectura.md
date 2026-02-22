@@ -1,6 +1,6 @@
 # Arquitectura del Modelo
 
-Estructura de eventos y variables. Ver [[Modelo de Técnicos#Conceptos TPLL/TPS|Modelo de Técnicos]] para TPLL/TPS, [[Configuración]] para parámetros, [[Métricas#Métricas principales|Métricas]] para resultados.
+Estructura de eventos y variables. Ver [[Modelo-de-Técnicos#Conceptos-TPLLTPS|Modelo de Técnicos]] para TPLL/TPS, [[Configuración]] para parámetros, [[Métricas#Métricas-principales|Métricas]] para resultados.
 
 ## Esquema de eventos
 

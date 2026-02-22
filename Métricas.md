@@ -1,6 +1,6 @@
 # Métricas
 
-Métricas de la simulación. Ver [[Arquitectura#Clasificación de variables|Arquitectura]] para variables de estado y [[API#Atributos del estado|API]] para acceso programático.
+Métricas de la simulación. Ver [[Arquitectura#Clasificación-de-variables|Arquitectura]] para variables de estado y [[API#Atributos-del-estado|API]] para acceso programático.
 
 ## Métricas principales
 

@@ -1,6 +1,6 @@
 # API
 
-Uso programático de la simulación. Ver [[Uso#Simulación individual|Uso]] para la línea de comandos y [[Métricas#Métricas principales|Métricas]] para las variables de resultado.
+Uso programático de la simulación. Ver [[Uso#Simulación-individual|Uso]] para la línea de comandos y [[Métricas#Métricas-principales|Métricas]] para las variables de resultado.
 
 ## Simulación individual
 

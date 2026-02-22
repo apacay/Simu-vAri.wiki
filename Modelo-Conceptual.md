@@ -1,6 +1,6 @@
 # Documento conceptual: Simulación de Plataforma Técnica SaaS
 
-Este documento explica, sin referencias al código, qué se simula, qué funciones de probabilidad (FDP) se usan y qué se obtiene al final. Ver [[Glosario]] para acrónimos y [[Arquitectura#Esquema de eventos|Arquitectura]] para el flujo de eventos.
+Este documento explica, sin referencias al código, qué se simula, qué funciones de probabilidad (FDP) se usan y qué se obtiene al final. Ver [[Glosario]] para acrónimos y [[Arquitectura#Esquema-de-eventos|Arquitectura]] para el flujo de eventos.
 
 ---
 

@@ -1,6 +1,6 @@
 # Uso
 
-Comandos y parámetros. Ver [[API#Simulación individual|API]] para uso desde código y [[Instalación#Requisitos|Instalación]] para requisitos.
+Comandos y parámetros. Ver [[API#Simulación-individual|API]] para uso desde código y [[Instalación#Requisitos|Instalación]] para requisitos.
 
 ## Simulación individual
 

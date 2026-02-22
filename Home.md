@@ -30,7 +30,7 @@ python run_benchmark.py --runs 20 --graficos
 - [[Arquitectura]] - Estructura del modelo
 - [[Configuración]] - Parámetros ajustables
 - [[Métricas]] - Variables de resultado
-- [[Modelo de Técnicos]] - [[Glosario|TPLL]], [[Glosario|TPS]] y capacidad
+- [[Modelo-de-Técnicos]] - [[Glosario|TPLL]], [[Glosario|TPS]] y capacidad
 - [[API]] - Uso desde código Python
 - [[Modelo-Conceptual]] - FDP y flujo conceptual
 - [[Glosario]] - Acrónimos

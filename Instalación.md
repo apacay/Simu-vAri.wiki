@@ -1,6 +1,6 @@
 # Instalación
 
-Requisitos y configuración inicial. Ver [[Uso#Simulación individual|Uso]] para ejecución y [[Configuración|Configuración]] para parámetros avanzados.
+Requisitos y configuración inicial. Ver [[Uso#Simulación-individual|Uso]] para ejecución y [[Configuración|Configuración]] para parámetros avanzados.
 
 ## Requisitos
 

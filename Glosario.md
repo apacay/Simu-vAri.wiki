@@ -1,6 +1,6 @@
 # Glosario
 
-Acrónimos usados en la documentación. Ver [[Arquitectura#Clasificación de variables|Arquitectura]], [[Modelo de Técnicos#Conceptos TPLL/TPS|Modelo de Técnicos]], [[Métricas#Métricas principales|Métricas]].
+Acrónimos usados en la documentación. Ver [[Arquitectura#Clasificación-de-variables|Arquitectura]], [[Modelo-de-Técnicos#Conceptos-TPLLTPS|Modelo de Técnicos]], [[Métricas#Métricas-principales|Métricas]].
 
 | Acrónimo | Significado | Descripción |
 |----------|-------------|-------------|
