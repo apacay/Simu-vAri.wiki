@@ -1,5 +1,7 @@
 # Instalación
 
+Requisitos y configuración inicial. Ver [[Uso#Simulación individual|Uso]] para ejecución y [[Configuración|Configuración]] para parámetros avanzados.
+
 ## Requisitos
 
 - **Python 3.8+** (usa solo biblioteca estándar)

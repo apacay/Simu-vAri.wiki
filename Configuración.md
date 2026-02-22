@@ -1,6 +1,6 @@
 # Configuración
 
-Todos los parámetros se encuentran en `simulacion/config.py`.
+Todos los parámetros se encuentran en `simulacion/config.py`. Ver [[Arquitectura#Clasificación de variables|Arquitectura]] para el contexto del modelo.
 
 ## Parámetros de tiempo
 
@@ -14,7 +14,7 @@ DIAS_TRIMESTRE = 120
 
 ```python
 COSTO_DESARROLLO_MENSUAL = 16000      # Costo fijo mensual
-COSTO_MKT_POR_CLIENTE_NUEVO = 25      # Costo adquisición cliente
+COSTO_MKT_POR_CLIENTE_NUEVO = 25      # Costo adquisición cliente ([[Glosario|MKT]])
 CREDITOS_PREPAGO_BLOQUE = 460         # Créditos por bloque
 PRECIO_RENOVACION_PREPAGO = 354.2     # Precio bloque prepago
 PRECIO_SUSCRIPCION_MENSUAL = 10       # Precio suscripción
@@ -88,8 +88,8 @@ PROB_CONVERSION_TA_A_PAQUETE = 0.05       # 5%
 ## Técnicos
 
 ```python
-MINUTOS_DIA_DEV = 360                 # 6 horas/día
-MINUTOS_DIA_APPS_IT = 480             # 8 horas/día
+MINUTOS_DIA_DEV = 360                 # 6 h/día ([[Glosario|Dev]])
+MINUTOS_DIA_APPS_IT = 480             # 8 h/día ([[Glosario|Apps/IT]])
 SEMANAS_CICLO_CONTRATACION = 3
 PROB_ROTACION_TECNICO_SEMANAL = 0.01  # 1%/semana
 ```

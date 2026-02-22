@@ -1,24 +1,26 @@
 # Modelo de Técnicos
 
-## Conceptos TPLL/TPS
+Modelo de disponibilidad de técnicos. Ver [[Arquitectura#Flujo diario|Arquitectura]] para el flujo general y [[Configuración#Técnicos|Configuración]] para parámetros (minutos/día, rotación).
+
+## Conceptos [[Glosario|TPLL]]/[[Glosario|TPS]]
 
 | Concepto | Significado |
 |----------|-------------|
-| **TPLL** | Tiempo Próxima Llegada de clientes |
-| **TPS[]** | Vector de Tiempos Próxima Salida (cuando se libera cada técnico) |
-| **HIGH_VALUE** | `inf` - indica técnico libre |
+| **[[Glosario|TPLL]]** | Tiempo Próxima Llegada de clientes |
+| **[[Glosario|TPS]]** | Vector de Tiempos Próxima Salida (cuando se libera cada técnico). |
+| **[[Glosario|HIGH_VALUE]]** | `inf` - indica técnico libre |
 
 ## Tipos de técnicos
 
 | Tipo | Capacidad/día | Trabajos que atiende |
 |------|---------------|----------------------|
-| **Dev** | 6 horas (360 min) | DESARROLLO, APPS, IT |
-| **Apps/IT** | 8 horas (480 min) | APPS, IT únicamente |
+| **[[Glosario|Dev]]** | 6 h (360 min) | DESARROLLO, APPS, [[Glosario|IT]] |
+| **[[Glosario|Apps/IT]]** | 8 h (480 min) | APPS, IT únicamente |
 
 ### Prioridad de asignación
 
-1. Trabajo DESARROLLO → Dev únicamente
-2. Trabajo APPS o IT → Apps/IT preferente, Dev si está libre
+1. Trabajo DESARROLLO → [[Glosario|Dev]] únicamente
+2. Trabajo APPS o [[Glosario|IT]] → [[Glosario|Apps/IT]] preferente, Dev si está libre
 
 ## Flujo al llegar un cliente
 

@@ -1,5 +1,7 @@
 # Arquitectura del Modelo
 
+Estructura de eventos y variables. Ver [[Modelo de Técnicos#Conceptos TPLL/TPS|Modelo de Técnicos]] para TPLL/TPS, [[Configuración]] para parámetros, [[Métricas#Métricas principales|Métricas]] para resultados.
+
 ## Esquema de eventos
 
 La simulación sigue un esquema de eventos discretos:
@@ -7,7 +9,7 @@ La simulación sigue un esquema de eventos discretos:
 | Evento | Frecuencia | Descripción |
 |--------|------------|-------------|
 | Llegada de cliente | Diaria | Nuevos + asiduos |
-| Corte mensual | Cada 30 días | Cobro suscripciones, reposición MKT |
+| Corte mensual | Cada 30 días | Cobro suscripciones, reposición [[Glosario|MKT]] |
 | Corte semanal | Cada 7 días | Rotación técnicos, métricas |
 | Implementación | Cada N días | Inestabilidad del sistema |
 | Agotamiento prepago | Variable | Renovación de bloque |
@@ -22,17 +24,17 @@ Inicio del día
     ├── Rotación de técnicos (semanal)
     │
     ├── Calcular trabajos asiduos
-    ├── Calcular clientes nuevos (según MKT)
+    ├── Calcular clientes nuevos (según [[Glosario|MKT]])
     │
     ├── Verificar implementación
     ├── Ajuste de calendarización (semanal)
     │
-    ├── Procesar llegadas TDN (horario laboral, EaE)
-    ├── Procesar llegadas TDOFF (batch)
+    ├── Procesar llegadas [[Glosario|TDN]] (horario laboral, [[Glosario|EaE]])
+    ├── Procesar llegadas [[Glosario|TDOFF]] (batch)
     │
     ├── Pagar desarrollos (inicio de mes)
     ├── Cobrar suscripciones (fin de mes)
-    ├── Reponer créditos MKT (fin de mes)
+    ├── Reponer créditos [[Glosario|MKT]] (fin de mes)
     │
     └── Verificar equilibrio
         Capturar métricas (semanal)
@@ -55,11 +57,11 @@ Mínimo necesario para describir el sistema en un punto:
 | Variable | Descripción |
 |----------|-------------|
 | T | Reloj de simulación (día actual) |
-| PE_Trabajo_Aislado | Clientes esporádicos |
+| PE_Trabajo_Aislado | Clientes esporádicos ([[Glosario|TA]]) |
 | Asiduos_Suscripcion, Asiduos_Prepago | Recurrentes por tipo |
-| CE_Suscripcion, CE_Prepago | CE no asiduos |
+| CE_Suscripcion, CE_Prepago | [[Glosario|CE]] no asiduos |
 | Disconformes_* | Insatisfechos por segmento |
-| Tecnicos_Dev, Tecnicos_AppsIT | Capacidad técnica |
+| Tecnicos_Dev, Tecnicos_AppsIT | Capacidad ([[Glosario|Dev]], [[Glosario|Apps/IT]]) |
 | creditos_prepago_global | Créditos del bloque |
 | ULTIMO_DIA_IMPLEMENTACION | Estado del ciclo |
 | contrataciones_pendientes | Cola de técnicos |
@@ -89,7 +91,7 @@ Objetivos de la simulación:
 | Tipo | Probabilidad | Costo | Duración |
 |------|--------------|-------|----------|
 | APPS | 52% | 1.0 cr/min | Normal(15, 35) min |
-| IT | 43% | 1.25 cr/min | Normal(5, 40) min |
+| [[Glosario|IT]] | 43% | 1.25 cr/min | Normal(5, 40) min |
 | DESARROLLO | 5% | 30 cr/hora | 2-20 horas |
 
 ## Satisfacción

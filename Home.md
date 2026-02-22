@@ -7,9 +7,9 @@ Simulación por eventos discretos (día a día) de una plataforma que conecta t�
 ## Características principales
 
 - **Tres modalidades de pago**: Suscripción, Prepago y Trabajo Aislado
-- **Tipos de clientes**: Nuevos (adquiridos vía marketing) y Preexistentes (PE)
-- **Tipos de trabajos**: Apps (52%), IT (43%), Desarrollo (5%)
-- **Modelo de técnicos**: Devs y Apps/IT con disponibilidad TPLL/TPS
+- **Tipos de clientes**: Nuevos (adquiridos vía [[Glosario|MKT]]) y Preexistentes ([[Glosario|PE]])
+- **Tipos de trabajos**: Apps (52%), [[Glosario|IT]] (43%), Desarrollo (5%)
+- **Modelo de técnicos**: [[Glosario|Dev]]s y [[Glosario|Apps/IT]] con disponibilidad [[Glosario|TPLL]]/[[Glosario|TPS]]
 - **Métricas financieras**: Beneficio neto, día de equilibrio, mejor trimestre
 - **Sistema de satisfacción**: Modelo probabilístico con múltiples factores
 
@@ -30,8 +30,10 @@ python run_benchmark.py --runs 20 --graficos
 - [[Arquitectura]] - Estructura del modelo
 - [[Configuración]] - Parámetros ajustables
 - [[Métricas]] - Variables de resultado
-- [[Modelo de Técnicos]] - TPLL, TPS y capacidad
+- [[Modelo de Técnicos]] - [[Glosario|TPLL]], [[Glosario|TPS]] y capacidad
 - [[API]] - Uso desde código Python
+- [[Modelo-Conceptual]] - FDP y flujo conceptual
+- [[Glosario]] - Acrónimos
 
 ## Estructura del proyecto
 

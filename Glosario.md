@@ -1,5 +1,7 @@
 # Glosario
 
+Acrónimos usados en la documentación. Ver [[Arquitectura#Clasificación de variables|Arquitectura]], [[Modelo de Técnicos#Conceptos TPLL/TPS|Modelo de Técnicos]], [[Métricas#Métricas principales|Métricas]].
+
 | Acrónimo | Significado | Descripción |
 |----------|-------------|-------------|
 | **SaaS** | Software as a Service | Modelo de entrega de software en la nube |

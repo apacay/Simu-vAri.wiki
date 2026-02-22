@@ -1,5 +1,7 @@
 # API
 
+Uso programático de la simulación. Ver [[Uso#Simulación individual|Uso]] para la línea de comandos y [[Métricas#Métricas principales|Métricas]] para las variables de resultado.
+
 ## Simulación individual
 
 ```python
@@ -32,14 +34,14 @@ estado.COSTOS_DESARROLLO
 estado.COSTO_MKT
 estado.COSTOS_TECNICOS
 
-# Clientes
+# Clientes ([[Glosario|PE]], [[Glosario|CE]], [[Glosario|TA]])
 estado.Suscripciones_Totales
 estado.Prepagos_Totales
 estado.PE_Trabajo_Aislado
 estado.Asiduos_Suscripcion
 estado.Asiduos_Prepago
 
-# Técnicos
+# Técnicos ([[Glosario|Dev]], [[Glosario|Apps/IT]])
 estado.Tecnicos_Dev
 estado.Tecnicos_AppsIT
 
