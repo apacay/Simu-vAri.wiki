@@ -14,7 +14,7 @@ DIAS_TRIMESTRE = 120
 
 ```python
 COSTO_DESARROLLO_MENSUAL = 16000      # Costo fijo mensual
-COSTO_MKT_POR_CLIENTE_NUEVO = 25      # Costo adquisición cliente ([MKT](https://github.com/apacay/Simu-vAri/wiki/Glosario)])
+COSTO_MKT_POR_CLIENTE_NUEVO = 25      # Costo adquisición cliente ([MKT](https://github.com/apacay/Simu-vAri/wiki/Glosario))
 CREDITOS_PREPAGO_BLOQUE = 460         # Créditos por bloque
 PRECIO_RENOVACION_PREPAGO = 354.2     # Precio bloque prepago
 PRECIO_SUSCRIPCION_MENSUAL = 10       # Precio suscripción
@@ -88,8 +88,8 @@ PROB_CONVERSION_TA_A_PAQUETE = 0.05       # 5%
 ## Técnicos
 
 ```python
-MINUTOS_DIA_DEV = 360                 # 6 h/día ([Dev](https://github.com/apacay/Simu-vAri/wiki/Glosario)])
-MINUTOS_DIA_APPS_IT = 480             # 8 h/día ([Apps/IT](https://github.com/apacay/Simu-vAri/wiki/Glosario)])
+MINUTOS_DIA_DEV = 360                 # 6 h/día ([Dev](https://github.com/apacay/Simu-vAri/wiki/Glosario))
+MINUTOS_DIA_APPS_IT = 480             # 8 h/día ([Apps/IT](https://github.com/apacay/Simu-vAri/wiki/Glosario))
 SEMANAS_CICLO_CONTRATACION = 3
 PROB_ROTACION_TECNICO_SEMANAL = 0.01  # 1%/semana
 ```

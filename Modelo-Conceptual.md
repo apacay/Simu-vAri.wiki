@@ -8,13 +8,13 @@ Este documento explica, sin referencias al código, qué se simula, qué funcion
 
 Se simula una plataforma técnica SaaS que conecta clientes con técnicos especializados. La plataforma presta servicios de soporte en tres tipos de trabajo: aplicaciones (Apps), infraestructura IT y desarrollo de software.
 
-Los clientes pueden ser preexistentes ([PE](https://github.com/apacay/Simu-vAri/wiki/Glosario)]) o nuevos (atraídos por [MKT](https://github.com/apacay/Simu-vAri/wiki/Glosario)]). La simulación avanza día a día durante un horizonte configurable (por defecto hasta 3653 días).
+Los clientes pueden ser preexistentes ([PE](https://github.com/apacay/Simu-vAri/wiki/Glosario)) o nuevos (atraídos por [MKT](https://github.com/apacay/Simu-vAri/wiki/Glosario)). La simulación avanza día a día durante un horizonte configurable (por defecto hasta 3653 días).
 
 ### Estado inicial
 
-- 940 clientes de [TA](https://github.com/apacay/Simu-vAri/wiki/Glosario)] (pagan por servicio ocasional).
+- 940 clientes de [TA](https://github.com/apacay/Simu-vAri/wiki/Glosario) (pagan por servicio ocasional).
 - 47 suscriptores (14 asiduos, 33 ocasionales) y 13 prepagos (3 asiduos, 10 ocasionales).
-- 2 técnicos [Dev](https://github.com/apacay/Simu-vAri/wiki/Glosario)] y 5 técnicos [Apps/IT](https://github.com/apacay/Simu-vAri/wiki/Glosario)].
+- 2 técnicos [Dev](https://github.com/apacay/Simu-vAri/wiki/Glosario) y 5 técnicos [Apps/IT](https://github.com/apacay/Simu-vAri/wiki/Glosario).
 - Bloque global de 460 créditos prepago compartido.
 - Presupuesto mensual de marketing (ej. 2000 créditos).
 
@@ -22,7 +22,7 @@ Los clientes pueden ser preexistentes ([PE](https://github.com/apacay/Simu-vAri/
 
 1. Determinación de la demanda diaria: trabajos de asiduos y clientes nuevos.
 2. Implementaciones: cada N días una implementación genera un período de inestabilidad (15% de esos días).
-3. Llegadas: en horario laboral se procesan [EaE](https://github.com/apacay/Simu-vAri/wiki/Glosario)]; fuera de horario o fines de semana, en batch.
+3. Llegadas: en horario laboral se procesan [EaE](https://github.com/apacay/Simu-vAri/wiki/Glosario); fuera de horario o fines de semana, en batch.
 4. Asignación de técnicos: si no hay técnico libre, el trabajo se pierde por calendarización.
 5. Procesos mensuales: cobro de suscripciones, no renovación de insatisfechos, reponer marketing, costo fijo de desarrollo.
 6. Procesos semanales: ajuste de calendarización, rotación de técnicos, contratación por trabajos perdidos.
@@ -57,8 +57,8 @@ Los clientes pueden ser preexistentes ([PE](https://github.com/apacay/Simu-vAri/
 
 | Fenómeno | FDP | Parámetros | Dónde |
 |----------|-----|------------|-------|
-| ¿Preexistente? | Bernoulli | p según scoring_IA (20% base hasta 70% máx.). | Proporción nuevo vs [PE](https://github.com/apacay/Simu-vAri/wiki/Glosario)]. |
-| Tipo cliente nuevo | Multinomial | 90% [TA](https://github.com/apacay/Simu-vAri/wiki/Glosario)], 7% [CE](https://github.com/apacay/Simu-vAri/wiki/Glosario)] no asiduo, 3% CE asiduo. | Segmentación de nuevos. |
+| ¿Preexistente? | Bernoulli | p según scoring_IA (20% base hasta 70% máx.). | Proporción nuevo vs [PE](https://github.com/apacay/Simu-vAri/wiki/Glosario). |
+| Tipo cliente nuevo | Multinomial | 90% [TA](https://github.com/apacay/Simu-vAri/wiki/Glosario), 7% [CE](https://github.com/apacay/Simu-vAri/wiki/Glosario) no asiduo, 3% CE asiduo. | Segmentación de nuevos. |
 
 ### Calendarización y satisfacción (modelo Beta)
 
@@ -85,7 +85,7 @@ Los clientes pueden ser preexistentes ([PE](https://github.com/apacay/Simu-vAri/
 | No renovación suscripción | Beta, media 0.80 |
 | No renovación prepago | Beta, media 0.80 |
 | Abandono prepago insatisfecho | Beta, media 0.60 |
-| [TA](https://github.com/apacay/Simu-vAri/wiki/Glosario)] → paquete | Beta, media 0.05 |
+| [TA](https://github.com/apacay/Simu-vAri/wiki/Glosario) → paquete | Beta, media 0.05 |
 | Asiduo tras conversión | Beta, media 0.30 |
 
 ### Rotación de técnicos
@@ -115,7 +115,7 @@ Los clientes pueden ser preexistentes ([PE](https://github.com/apacay/Simu-vAri/
 ### Estado final
 
 - Cantidad final de suscriptores, prepagos, clientes de trabajo aislado.
-- Cantidad final de técnicos [Dev](https://github.com/apacay/Simu-vAri/wiki/Glosario)] y [Apps/IT](https://github.com/apacay/Simu-vAri/wiki/Glosario)].
+- Cantidad final de técnicos [Dev](https://github.com/apacay/Simu-vAri/wiki/Glosario) y [Apps/IT](https://github.com/apacay/Simu-vAri/wiki/Glosario).
 
 ### En el benchmark (N corridas)
 
@@ -131,12 +131,12 @@ Los clientes pueden ser preexistentes ([PE](https://github.com/apacay/Simu-vAri/
 Cada día:
   • Trabajos asiduos: Binomial negativa
   • Clientes nuevos: Poisson
-  • Horario laboral (95%): llegadas [EaE](https://github.com/apacay/Simu-vAri/wiki/Glosario)] con inter-arribos Exponencial
+  • Horario laboral (95%): llegadas [EaE](https://github.com/apacay/Simu-vAri/wiki/Glosario) con inter-arribos Exponencial
   • Tipo trabajo: Multinomial → duración Normal truncada (Apps/IT) o Binomial negativa (Desarrollo)
   • Técnicos: si no hay libre → calendarización por falta de capacidad
   • Calendarización, arrepentimiento, falta, satisfacción, cobro: Beta
   • Semanal: rotación Binomial, contratación según trabajos perdidos
-  • Mensual: cobro suscripciones, no renovación (Beta), reponer [MKT](https://github.com/apacay/Simu-vAri/wiki/Glosario)], pagar desarrollos
+  • Mensual: cobro suscripciones, no renovación (Beta), reponer [MKT](https://github.com/apacay/Simu-vAri/wiki/Glosario), pagar desarrollos
 ```
 
 ---

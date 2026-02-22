@@ -34,14 +34,14 @@ estado.COSTOS_DESARROLLO
 estado.COSTO_MKT
 estado.COSTOS_TECNICOS
 
-# Clientes ([PE](https://github.com/apacay/Simu-vAri/wiki/Glosario)], [CE](https://github.com/apacay/Simu-vAri/wiki/Glosario)], [TA](https://github.com/apacay/Simu-vAri/wiki/Glosario)])
+# Clientes ([PE](https://github.com/apacay/Simu-vAri/wiki/Glosario), [CE](https://github.com/apacay/Simu-vAri/wiki/Glosario), [TA](https://github.com/apacay/Simu-vAri/wiki/Glosario))
 estado.Suscripciones_Totales
 estado.Prepagos_Totales
 estado.PE_Trabajo_Aislado
 estado.Asiduos_Suscripcion
 estado.Asiduos_Prepago
 
-# Técnicos ([Dev](https://github.com/apacay/Simu-vAri/wiki/Glosario)], [Apps/IT](https://github.com/apacay/Simu-vAri/wiki/Glosario)])
+# Técnicos ([Dev](https://github.com/apacay/Simu-vAri/wiki/Glosario), [Apps/IT](https://github.com/apacay/Simu-vAri/wiki/Glosario))
 estado.Tecnicos_Dev
 estado.Tecnicos_AppsIT
 
