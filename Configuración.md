@@ -102,3 +102,12 @@ PROB_ROTACION_TECNICO_SEMANAL = 0.01  # 1%/semana
 ```python
 PORCENTAJE_DIAS_INESTABILIDAD = 0.15  # 15% del ciclo
 ```
+
+## A/B Testing (suscripción vs prepago)
+
+```python
+PROB_TIPO_PAGO_SUSCRIPCION_CLIENTE_NUEVO_CE = 0.50  # Default 50/50
+CONCENTRACION_BETA_TIPO_PAGO_NUEVO_CE = 10          # Concentración Beta
+```
+
+> **Nota:** El parámetro `PROB_TIPO_PAGO_SUSCRIPCION_CLIENTE_NUEVO_CE` es modificable vía CLI con `--ab-suscripcion`. Un valor de 0.50 indica 50% probabilidad de suscripción, 50% prepago.

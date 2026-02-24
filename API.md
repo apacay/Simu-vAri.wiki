@@ -9,10 +9,11 @@ from simulacion.principal import ejecutar_simulacion
 
 # Ejecutar simulación
 estado = ejecutar_simulacion(
-    T_FINAL=365,      # Días a simular
-    N=30,             # Frecuencia implementaciones
-    M=2000,           # Presupuesto marketing mensual
-    verbose=True      # Imprimir resultados
+    T_FINAL=365,                # Días a simular
+    N=30,                       # Frecuencia implementaciones
+    M=2000,                     # Presupuesto marketing mensual
+    prob_suscripcion_nuevo=0.50, # A/B: prob. cliente nuevo elija suscripción
+    verbose=True                # Imprimir resultados
 )
 
 # Acceder a resultados
@@ -68,6 +69,7 @@ resultados = ejecutar_benchmark(
     T_FINAL=365,
     N=30,
     M=2000,
+    prob_suscripcion_nuevo=0.50,  # A/B: prob. cliente nuevo elija suscripción
     seed=42        # Opcional, para reproducibilidad
 )
 

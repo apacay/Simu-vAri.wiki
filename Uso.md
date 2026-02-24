@@ -7,7 +7,7 @@ Comandos y parámetros. Ver [API](https://github.com/apacay/Simu-vAri/wiki/API#S
 ### Ejecución básica
 
 ```bash
-python run_simulacion.py --dias 365 --implementaciones 30 --marketing 2000
+python run_simulacion.py --dias 365 --implementaciones 30 --marketing 2000 --ab-suscripcion 0.50
 ```
 
 ### Parámetros
@@ -17,6 +17,7 @@ python run_simulacion.py --dias 365 --implementaciones 30 --marketing 2000
 | `--dias` | `-T` | Días a simular | 365 |
 | `--implementaciones` | `-N` | Frecuencia de implementaciones (días) | 30 |
 | `--marketing` | `-M` | Presupuesto mensual [MKT](https://github.com/apacay/Simu-vAri/wiki/Glosario) (500-4500) | 2000 |
+| `--ab-suscripcion` | - | Probabilidad cliente nuevo elija suscripción (0.0-1.0) | 0.50 |
 | `--silencioso` | `-q` | No imprimir resultados | - |
 | `--graficos` | `-g` | Generar gráficos PNG | - |
 
@@ -25,6 +26,9 @@ python run_simulacion.py --dias 365 --implementaciones 30 --marketing 2000
 ```bash
 # Simulación corta
 python run_simulacion.py -T 90 -N 14 -M 3000
+
+# A/B testing: 80% suscripción, 20% prepago
+python run_simulacion.py --dias 365 --ab-suscripcion 0.80
 
 # Silencioso con gráficos
 python run_simulacion.py --dias 365 --marketing 4500 -q -g
@@ -40,7 +44,7 @@ python run_simulacion.py -T 180 -M 500 --graficos
 ### Ejecución básica
 
 ```bash
-python run_benchmark.py --runs 20 --graficos
+python run_benchmark.py --runs 20 --ab-suscripcion 0.50 --graficos
 ```
 
 ### Parámetros
@@ -51,6 +55,7 @@ python run_benchmark.py --runs 20 --graficos
 | `--dias` | `-T` | Días por corrida | 3653 |
 | `--implementaciones` | `-N` | Frecuencia implementaciones | 30 |
 | `--marketing` | `-M` | Presupuesto [MKT](https://github.com/apacay/Simu-vAri/wiki/Glosario) | 2000 |
+| `--ab-suscripcion` | - | Probabilidad cliente nuevo elija suscripción (0.0-1.0) | 0.50 |
 | `--seed` | `-s` | Semilla para reproducibilidad | - |
 | `--graficos` | `-g` | Generar gráficos | - |
 | `--output-graficos` | - | Directorio de gráficos | graficos_benchmark |
@@ -62,6 +67,9 @@ python run_benchmark.py --runs 20 --graficos
 ```bash
 # 50 corridas con semilla fija
 python run_benchmark.py -r 50 -T 365 -s 42 -g
+
+# A/B testing: 70% suscripción
+python run_benchmark.py --runs 30 --ab-suscripcion 0.70 --graficos
 
 # Exportar métricas a JSON
 python run_benchmark.py --runs 30 --output-metricas resultados.json
