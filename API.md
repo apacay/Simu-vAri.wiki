@@ -134,6 +134,7 @@ cfg.binomial(n=10, p=0.5)              # Binomial
 cfg.binomial_negativa(r=5, p=0.2)      # Binomial negativa
 cfg.normal_truncada(media=15, std=35, min_val=0, max_val=120)
 cfg.prob_efectiva_beta(media=0.5, concentracion=10)
+cfg.dirichlet_3(alpha1, alpha2, alpha3)  # Devuelve (p1, p2, p3) que suman 1
 
 # Utilidades
 cfg.generar_inter_arribo(lambda_per_minuto=0.1)

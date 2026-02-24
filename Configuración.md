@@ -35,12 +35,15 @@ TRABAJOS_DIARIOS_MAX_ABS = 200
 TRABAJO_POR_ASIDUO_DIA = 1.0          # Trabajos por asiduo/día
 ```
 
-## Probabilidades de tipo de trabajo
+## Tipo de trabajo (Dirichlet)
 
 ```python
-PROB_APPS = 0.52                      # 52% Apps
-PROB_IT = 0.43                        # 43% IT
-# Resto (5%) = Desarrollo
+# Dirichlet: proporciones variables día a día
+CONCENTRACION_TIPO_TRABAJO = 50       # Mayor = menos dispersión
+DIRICHLET_ALPHA_APPS = 26.0           # α = 50 × 0.52
+DIRICHLET_ALPHA_IT = 21.5             # α = 50 × 0.43
+DIRICHLET_ALPHA_DEV = 2.5             # α = 50 × 0.05
+# Media esperada: APPS ≈ 52%, IT ≈ 43%, DEV ≈ 5%
 ```
 
 ## Duraciones
