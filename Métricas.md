@@ -100,3 +100,34 @@ Capturadas semanalmente:
 | min | Valor mínimo |
 | p25, p50, p75 | Percentiles |
 | max | Valor máximo |
+
+---
+
+## Métricas extendidas (benchmark a largo plazo)
+
+Disponibles en `run_benchmark_completo.py` para análisis profundos:
+
+### Beneficios por período
+
+| Métrica | Descripción |
+|---------|-------------|
+| beneficio_primeros_6_meses | Beneficio acumulado al mes 6 |
+| beneficio_primeros_12_meses | Beneficio acumulado al mes 12 |
+| prepago_primeros_6_meses | Ingresos prepago en primeros 6 meses |
+| suscripcion_primeros_6_meses | Ingresos suscripción en primeros 6 meses |
+
+### Satisfacción promedio
+
+| Métrica | Descripción |
+|---------|-------------|
+| satisfaccion_promedio_prepago | % satisfacción prepago promediado semanalmente |
+| satisfaccion_promedio_suscripcion | % satisfacción suscripción promediado semanalmente |
+| satisfaccion_promedio_general | % satisfacción global promediado semanalmente |
+
+### Desglose de beneficios finales
+
+| Métrica | Descripción |
+|---------|-------------|
+| beneficio_prepago_final | Beneficio neto acumulado de prepago |
+| beneficio_suscripcion_final | Beneficio neto acumulado de suscripción |
+| beneficio_trabajos_final | Beneficio neto acumulado de trabajos aislados |

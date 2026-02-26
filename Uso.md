@@ -82,3 +82,57 @@ python run_benchmark.py --runs 30 --output-metricas resultados.json
 - `histograma_equilibrio.png` - Distribución del día de equilibrio
 - `serie_beneficio_acumulado.png` - Serie temporal media±σ
 - `metricas_agregadas.png` - Barras con estadísticas
+
+---
+
+## Benchmark completo a largo plazo
+
+Análisis multivariable a 10 años con AB testing, releases y marketing.
+
+### Ejecución básica
+
+```bash
+python run_benchmark_completo.py --runs 5000 --workers 4
+```
+
+### Parámetros
+
+| Parámetro | Corto | Descripción | Default |
+|-----------|-------|-------------|---------|
+| `--runs` | `-r` | Corridas por configuración | 5000 |
+| `--rapido` | - | Modo rápido (3 corridas, configs reducidas) | - |
+| `--seed` | `-s` | Semilla para reproducibilidad | 42 |
+| `--output-dir` | `-o` | Directorio de salida | benchmark_10_anos |
+| `--workers` | `-w` | Workers paralelos (recomendado: 4-8) | 1 |
+| `--solo-graficos` | - | Regenerar gráficos desde JSON existente | - |
+
+### Variables evaluadas
+
+| Variable | Valores |
+|----------|---------|
+| **AB Testing** | 0-100 (100% prepago), 100-0 (100% suscripción), 50-50 |
+| **Releases** | Semanales (7d), Mensuales (30d), Trimestrales (90d) |
+| **Marketing** | 500, 1500, 2500 créditos/mes |
+
+### Ejemplos
+
+```bash
+# Benchmark completo (27 configs × 5000 corridas)
+python run_benchmark_completo.py --runs 5000 --workers 8
+
+# Prueba rápida
+python run_benchmark_completo.py --rapido
+
+# Regenerar gráficos sin re-ejecutar
+python run_benchmark_completo.py --solo-graficos
+```
+
+### Archivos generados
+
+- `resultados_benchmark.json` - Datos completos
+- `comparacion_AB.png` - Beneficio por tipo de AB testing
+- `comparacion_Releases.png` - Beneficio por frecuencia de releases
+- `comparacion_Marketing.png` - Beneficio por presupuesto marketing
+- `comparacion_todas.png` - Comparativa de todas las configuraciones
+- `equilibrio_por_config.png` - Tasa de equilibrio por configuración
+- `CONCLUSIONES.md` - Análisis con insights no deducibles a priori

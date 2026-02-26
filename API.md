@@ -102,6 +102,14 @@ agregado = {
     "estadisticas": {
         "beneficio_final": {"media": ..., "std": ..., "min": ..., "max": ..., "p25": ..., "p50": ..., "p75": ...},
         "t_equilibrio": {...},
+        # Métricas extendidas (disponibles con run_benchmark_completo.py)
+        "beneficio_primeros_6_meses": {...},
+        "beneficio_primeros_12_meses": {...},
+        "prepago_primeros_6_meses": {...},
+        "suscripcion_primeros_6_meses": {...},
+        "satisfaccion_promedio_prepago": {...},
+        "satisfaccion_promedio_suscripcion": {...},
+        "satisfaccion_promedio_general": {...},
         # ...
     },
     "distribuciones": {
