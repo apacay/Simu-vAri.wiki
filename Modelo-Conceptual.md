@@ -48,7 +48,7 @@ Los clientes pueden ser preexistentes ([PE](https://github.com/apacay/Simu-vAri/
 
 | Fenómeno | FDP | Parámetros | Dónde |
 |----------|-----|------------|-------|
-| Tipo de trabajo | Multinomial | P(APPS)=52%, P(IT)=43%, P(DESARROLLO)=5%. | Qué trabajo pide el cliente. |
+| Tipo de trabajo | Dirichlet | α=(26, 21.5, 2.5) con concentración=50. Media esperada: APPS≈52%, IT≈43%, DEV≈5%. Proporciones por día. | Qué trabajo pide el cliente. |
 | Duración Apps | Normal truncada | μ=15 min, σ=35 min, [0,120]. | Tiempo del trabajo Apps. |
 | Duración IT | Normal truncada | μ=5 min, σ=40 min, [0,120]. | Tiempo del trabajo IT. |
 | Duración Desarrollo | Binomial negativa | r=5, p=0.35, sobre span [0,18]; luego +2 h. | Duración en [2,20] h. |
@@ -132,7 +132,7 @@ Cada día:
   • Trabajos asiduos: Binomial negativa
   • Clientes nuevos: Poisson
   • Horario laboral (95%): llegadas [EaE](https://github.com/apacay/Simu-vAri/wiki/Glosario) con inter-arribos Exponencial
-  • Tipo trabajo: Multinomial → duración Normal truncada (Apps/IT) o Binomial negativa (Desarrollo)
+  • Tipo trabajo: Dirichlet (proporciones variables por día) → duración Normal truncada (Apps/IT) o Binomial negativa (Desarrollo)
   • Técnicos: si no hay libre → calendarización por falta de capacidad
   • Calendarización, arrepentimiento, falta, satisfacción, cobro: Beta
   • Semanal: rotación Binomial, contratación según trabajos perdidos

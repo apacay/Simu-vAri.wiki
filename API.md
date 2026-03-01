@@ -9,10 +9,11 @@ from simulacion.principal import ejecutar_simulacion
 
 # Ejecutar simulación
 estado = ejecutar_simulacion(
-    T_FINAL=365,      # Días a simular
-    N=30,             # Frecuencia implementaciones
-    M=2000,           # Presupuesto marketing mensual
-    verbose=True      # Imprimir resultados
+    T_FINAL=365,                # Días a simular
+    N=30,                       # Frecuencia implementaciones
+    M=2000,                     # Presupuesto marketing mensual
+    prob_suscripcion_nuevo=0.50, # A/B: prob. cliente nuevo elija suscripción
+    verbose=True                # Imprimir resultados
 )
 
 # Acceder a resultados
@@ -68,6 +69,7 @@ resultados = ejecutar_benchmark(
     T_FINAL=365,
     N=30,
     M=2000,
+    prob_suscripcion_nuevo=0.50,  # A/B: prob. cliente nuevo elija suscripción
     seed=42        # Opcional, para reproducibilidad
 )
 
@@ -100,6 +102,14 @@ agregado = {
     "estadisticas": {
         "beneficio_final": {"media": ..., "std": ..., "min": ..., "max": ..., "p25": ..., "p50": ..., "p75": ...},
         "t_equilibrio": {...},
+        # Métricas extendidas (disponibles con run_benchmark_completo.py)
+        "beneficio_primeros_6_meses": {...},
+        "beneficio_primeros_12_meses": {...},
+        "prepago_primeros_6_meses": {...},
+        "suscripcion_primeros_6_meses": {...},
+        "satisfaccion_promedio_prepago": {...},
+        "satisfaccion_promedio_suscripcion": {...},
+        "satisfaccion_promedio_general": {...},
         # ...
     },
     "distribuciones": {
@@ -134,6 +144,7 @@ cfg.binomial(n=10, p=0.5)              # Binomial
 cfg.binomial_negativa(r=5, p=0.2)      # Binomial negativa
 cfg.normal_truncada(media=15, std=35, min_val=0, max_val=120)
 cfg.prob_efectiva_beta(media=0.5, concentracion=10)
+cfg.dirichlet_3(alpha1, alpha2, alpha3)  # Devuelve (p1, p2, p3) que suman 1
 
 # Utilidades
 cfg.generar_inter_arribo(lambda_per_minuto=0.1)
