@@ -34,6 +34,7 @@ python run_benchmark.py --runs 20 --graficos
 - [API](https://github.com/apacay/Simu-vAri/wiki/API) - Uso desde código Python
 - [Modelo-Conceptual](https://github.com/apacay/Simu-vAri/wiki/Modelo-Conceptual) - FDP y flujo conceptual
 - [Glosario](https://github.com/apacay/Simu-vAri/wiki/Glosario) - Acrónimos
+- [Benchmark-10-Años](https://github.com/apacay/Simu-vAri/wiki/Benchmark-10-Años) - Benchmark extendido con 27 configuraciones
 
 ## Estructura del proyecto
 
@@ -48,6 +49,17 @@ Ariel/
 │   └── principal.py    # Bucle principal
 ├── graficos/           # Gráficos de una corrida
 ├── graficos_benchmark/ # Gráficos de benchmark
-├── run_simulacion.py   # Entry point
-└── run_benchmark.py    # Entry point benchmark
+├── benchmark_10_anos/  # Resultados benchmark extendido
+│   ├── resultados_benchmark.json  # Datos exportados
+│   ├── casos_5_anos/  # Casos relevantes (3 configs)
+│   └── *.md           # Informes y conclusiones
+├── presentacion_v3_share/  # Presentación HTML autocontenida
+│   └── index.html
+├── run_simulacion.py   # Entry point simulación individual
+├── run_benchmark.py    # Entry point benchmark básico
+├── run_benchmark_completo.py      # Benchmark 27 configs, 5000 corridas
+├── run_benchmark_casos_relevantes.py  # 3 configs específicas
+├── run_benchmark_caso_extremo.py  # MKT 10000 (caso extremo)
+├── generar_presentacion_v3.py     # Genera presentación HTML
+└── generar_pdf_v3.py             # Exporta presentación a PDF
 ```
