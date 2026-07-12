@@ -108,11 +108,15 @@ python run_benchmark_completo.py --runs 5000 --workers 4
 
 ### Variables evaluadas
 
+Las etiquetas AB usan el formato **Suscripción-Prepago** (mismo criterio en código, gráficos y presentación):
+
 | Variable | Valores |
 |----------|---------|
-| **AB Testing** | 0-100 (100% prepago), 100-0 (100% suscripción), 50-50 |
+| **AB Testing** | `0-100` (100% prepago), `100-0` (100% suscripción), `50-50` (50% / 50%) |
 | **Releases** | Semanales (7d), Mensuales (30d), Trimestrales (90d) |
 | **Marketing** | 500, 1500, 2500 créditos/mes |
+
+Con `--solo-graficos`, los heatmaps regenerados incluyen esas etiquetas descriptivas; en `equilibrio_por_config.png` valores entre 0% y 1% se muestran con un decimal.
 
 ### Ejemplos
 

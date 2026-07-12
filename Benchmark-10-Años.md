@@ -12,9 +12,11 @@ Benchmark extendido que explora la viabilidad económica de la plataforma bajo 2
 
 | Variable | Valores | Descripción |
 |----------|---------|-------------|
-| **AB Testing** | 0-100, 50-50, 100-0 | % Suscripción vs Prepago |
+| **AB Testing** | `0-100`, `100-0`, `50-50` | Formato **Suscripción-Prepago** (ej. `0-100` = 0% suscripción / 100% prepago) |
 | **Frecuencia releases (N)** | 7, 30, 90 días | Semanales, Mensuales, Trimestrales |
 | **Marketing (M)** | 500, 1500, 2500 | Créditos mensuales |
+
+En los heatmaps (`comparacion_heatmap_beneficio.png`, `equilibrio_por_config.png`) las etiquetas AB aparecen expandidas, por ejemplo `0-100 (100% Prepago)`, `100-0 (100% Suscripción)`, `50-50 (50% Susc, 50% Prepago)`. Tasas de equilibrio menores a 1% se muestran con un decimal (ej. `0.3%`) para no ocultar casos raros.
 
 ## Hallazgos clave
 
